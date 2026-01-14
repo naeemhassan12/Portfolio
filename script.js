@@ -43,7 +43,7 @@ const projectsData = {
             'Product quick view',
             'Wishlist functionality'
         ],
-        liveUrl: 'https://fashion999.netlify.app',
+        liveUrl: 'https://ownwear.netlify.app/',
         image: 'assets/project-fashion.jpg'
     },
     shoes: {
