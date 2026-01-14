@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Muhammad Naeem Khan - Professional Web Developer & Software Engineer specializing in Full Stack Development, UI/UX Design, and AI Solutions">
+    <meta name="keywords" content="Web Developer, Software Engineer, Full Stack, UI/UX, Portfolio">
+    <meta name="author" content="Muhammad Naeem Khan">
+    <title>Muhammad Naeem Khan | Professional Web Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">Naeem<span class="logo-accent">.</span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary">Hire Me</a>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge fade-in">
+                    <i class="fas fa-code"></i>
+                    <span>Available for Freelance</span>
+                </div>
+                <h1 class="hero-title fade-in-up">
+                    Hello! I'm <br>
+                    <span class="gradient-text">Muhammad Naeem Khan</span>
+                </h1>
+                <p class="hero-subtitle fade-in-up">Web Developer & Software Engineer</p>
+                <p class="hero-description fade-in-up">
+                    I design and develop impactful web solutions with a focus on seamless user experiences and
+                    user-centric design.
+                </p>
+                <div class="hero-buttons fade-in-up">
+                    <a href="#projects" class="btn btn-primary btn-large">
+                        <span>View My Work</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-outline btn-large">
+                        <span>Get in Touch</span>
+                    </a>
+                </div>
+                <div class="hero-stats fade-in-up">
+                    <div class="stat-item">
+                        <h3>1.5+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>6+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>6</h3>
+                        <p>Services Offered</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <div class="image-wrapper">
+                    <div class="image-glow"></div>
+                    <img src="assets/profile.jpg" alt="Muhammad Naeem Khan" id="profileImage">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Get to Know Me</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3 class="gradient-text">Introduction</h3>
+                    <p>I am a dedicated Software Engineering student with a solid academic background and over one year
+                        five months of professional experience in frontend and backend web development.</p>
+                    <p>My expertise includes technologies such as HTML5, CSS3, JavaScript, Bootstrap, PHP and Laravel.
+                        I'm passionate about creating innovative solutions that solve real-world problems.</p>
+
+                    <div class="skills-grid">
+                        <div class="skill-tag">HTML5</div>
+                        <div class="skill-tag">CSS3</div>
+                        <div class="skill-tag">JavaScript</div>
+                        <div class="skill-tag">Bootstrap</div>
+                        <div class="skill-tag">PHP</div>
+                        <div class="skill-tag">Laravel</div>
+                        <div class="skill-tag">MySQL</div>
+                        <div class="skill-tag">Git</div>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-bullseye"></i>
+                            <div>
+                                <h4>Vision</h4>
+                                <p>To become a leading software engineer creating innovative digital solutions</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <h4>Mission</h4>
+                                <p>Deliver high-quality, user-centric applications that make a difference</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-timeline">
+                    <h3 class="gradient-text">Education</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <i class="fas fa-graduation-cap"></i>
+                                <h4>Islamia College University Peshawar</h4>
+                                <p>Software Engineering</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <i class="fas fa-school"></i>
+                                <h4>Prof: Zubair School and College</h4>
+                                <p>Intermediate Education</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <i class="fas fa-book"></i>
+                                <h4>Quaid Public High School, Athog</h4>
+                                <p>Secondary Education</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <i class="fas fa-laptop-code"></i>
+                                <h4>Frontier English and Computer Academy</h4>
+                                <p>Computer Education - Peshawar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">What I Do Best</span>
+                <h2 class="section-title">My Services</h2>
+                <p class="section-description">Comprehensive digital solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>I build responsive, Full Stack Development, ensuring seamless user experiences across all
+                        devices.</p>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> Responsive Design</span>
+                        <span><i class="fas fa-check"></i> Full Stack</span>
+                        <span><i class="fas fa-check"></i> SEO Optimized</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Android App Development</h3>
+                    <p>I create mobile apps with intuitive designs and smooth functionality for Android platforms.</p>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> Native Apps</span>
+                        <span><i class="fas fa-check"></i> User-Friendly</span>
+                        <span><i class="fas fa-check"></i> Performance</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>I design user-friendly and visually appealing interfaces, focusing on seamless and enjoyable user
+                        experiences.</p>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> User Research</span>
+                        <span><i class="fas fa-check"></i> Prototyping</span>
+                        <span><i class="fas fa-check"></i> Visual Design</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI Based Solutions</h3>
+                    <p>Artificial Intelligence based model integration with Web & Mobile Apps.</p>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> ML Integration</span>
+                        <span><i class="fas fa-check"></i> Smart Features</span>
+                        <span><i class="fas fa-check"></i> Automation</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>API Development & Integration</h3>
+                    <p>I develop and integrate APIs to enhance the functionality of web and mobile applications.</p>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> RESTful APIs</span>
+                        <span><i class="fas fa-check"></i> Third-party Integration</span>
+                        <span><i class="fas fa-check"></i> Secure</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Progressive Web Apps</h3>
+                    <p>I create Progressive Web Apps that offer native app-like experiences on the web.</p>
+                    <div class="service-features">
+                        <span><i class="fas fa-check"></i> Offline Support</span>
+                        <span><i class="fas fa-check"></i> Fast Loading</span>
+                        <span><i class="fas fa-check"></i> Installable</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-description">A showcase of my recent work and achievements</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-project="food">
+                    <div class="project-image">
+                        <img src="assets/project-food.jpg" alt="Food Menu Project">
+                        <div class="project-overlay">
+                            <button class="btn btn-primary btn-icon" onclick="openProject('food')">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3>Food Menu Website</h3>
+                        <p>A modern restaurant menu website with elegant design and smooth animations.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="tour">
+                    <div class="project-image">
+                        <img src="assets/project-tour.jpg" alt="Tour Website Project">
+                        <div class="project-overlay">
+                            <button class="btn btn-primary btn-icon" onclick="openProject('tour')">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Bootstrap</span>
+                        </div>
+                        <h3>Tour & Travel Website</h3>
+                        <p>Complete tour booking platform with destination showcases and booking features.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="fashion">
+                    <div class="project-image">
+                        <img src="assets/project-fashion.jpg" alt="Fashion Website Project">
+                        <div class="project-overlay">
+                            <button class="btn btn-primary btn-icon" onclick="openProject('fashion')">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3>Fashion E-commerce</h3>
+                        <p>Stylish e-commerce platform for fashion products with modern UI/UX.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="shoes">
+                    <div class="project-image">
+                        <img src="assets/project-shoes.svg" alt="Shoes Website Project">
+                        <div class="project-overlay">
+                            <button class="btn btn-primary btn-icon" onclick="openProject('shoes')">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3>Shoes E-commerce</h3>
+                        <p>Dynamic shoes shopping website with product filtering and cart functionality.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="dashboard">
+                    <div class="project-image">
+                        <img src="assets/project-dashboard.svg" alt="Dashboard Project">
+                        <div class="project-overlay">
+                            <button class="btn btn-primary btn-icon" onclick="openProject('dashboard')">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3>Admin Dashboard</h3>
+                        <p>Comprehensive admin dashboard with analytics, charts, and data management.</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project="portfolio">
+                    <div class="project-image">
+                        <img src="assets/project-portfolio.svg" alt="Portfolio Project">
+                        <div class="project-overlay">
+                            <button class="btn btn-primary btn-icon" onclick="openProject('portfolio')">
+                                <i class="fas fa-eye"></i> View Details
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <h3>Personal Portfolio</h3>
+                        <p>Professional portfolio website showcasing skills and projects.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Let's Connect</span>
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-description">Have a project in mind? Let's work together!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Kacha Mali Khel, City<br>Dera Ismail Khan, Pakistan</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:muhammadnaeemkhan.eng@gmail.com">muhammadnaeemkhan.eng@gmail.com</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+923138325588">+92 313 8325588</a></p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Naeem<span class="logo-accent">.</span></h3>
+                    <p>Crafting digital experiences with passion and precision.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> muhammadnaeemkhan.eng@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> +92 313 8325588</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Dera Ismail Khan, Pakistan</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Muhammad Naeem Khan. All rights reserved.</p>
+                <p>Designed & Developed with <i class="fas fa-heart"></i> by Naeem</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be injected by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
